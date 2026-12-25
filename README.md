@@ -1,6 +1,6 @@
 # fatalchip IN DEVELOPMENT
-<img width="1962" height="1135" alt="image" src="https://github.com/user-attachments/assets/b1711141-0951-4e32-a08a-2976bc6bee16" />
-<img width="1572" height="983" alt="image" src="https://github.com/user-attachments/assets/8de5b7a9-69da-46f8-ab84-a60c977eb519" />
+<img width="1954" height="1127" alt="image" src="https://github.com/user-attachments/assets/073aaa6c-f4a4-4e8a-8660-b58fced8a35a" />
+<img width="1503" height="897" alt="image" src="https://github.com/user-attachments/assets/e9ed7815-679b-485b-ab2b-3785d0f8611b" />
 
 ## Hardware
 
